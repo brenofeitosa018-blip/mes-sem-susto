@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -6,105 +5,121 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mês Sem Susto - R$ 27,90</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f8fafc;color:#0f172a;text-align:center}
-.container{max-width:680px;margin:auto;padding:0 20px}
-.hero{background:#0f172a;color:white;padding:45px 20px 35px}
-.hero h1{font-size:46px;color:#22c55e;line-height:1.05;margin:15px 0}
-.hero h2{font-size:20px;color:#e2e8f0;font-weight:normal;line-height:1.4}
-.hero p{color:#cbd5e1;font-size:17px;line-height:1.5}
-.btn{display:block;background:#22c55e;color:white;text-decoration:none;padding:18px;border-radius:12px;font-size:20px;font-weight:bold;margin:22px 0}
-.btn2{display:block;background:#0f172a;color:white;text-decoration:none;padding:18px;border-radius:12px;font-size:20px;font-weight:bold;margin:22px 0}
-section{padding:35px 20px}
-.card{background:white;border-radius:16px;padding:24px;text-align:left;margin:15px 0;box-shadow:0 2px 10px rgba(0,0,0,0.06)}
-.card h3{font-size:20px;margin:0 0 8px}
-.card p{font-size:16px;color:#475569;line-height:1.5;margin:0}
-.dark{background:#0f172a;color:white}
-.dark p{color:#cbd5e1}
-.box-white{background:white;color:#0f172a;border-radius:16px;padding:25px;text-align:left}
-.box-white li{list-style:none;margin:12px 0;font-size:17px}
-.price{font-size:36px;font-weight:bold;margin:10px 0}
-.faq{background:white;border-radius:12px;padding:18px;text-align:left;margin:12px 0}
-.faq b{display:block;margin-bottom:6px}
-.faq p{color:#475569;margin:0;font-size:16px;line-height:1.5}
-.small{font-size:13px;color:#64748b;line-height:1.5}
-footer{background:#0f172a;color:white;padding:30px 20px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#F5F0E6;color:#1a1a1a}
+.hero{background:#0B2B1F;color:#fff;padding:35px 22px 0;text-align:left}
+.hero .top{color:#D4AF37;font-size:13px;letter-spacing:2px;font-weight:bold}
+.hero h1{font-size:38px;line-height:1.1;margin:22px 0 16px}
+.hero h1 span{color:#E9C46A}
+.hero p{font-size:17px;line-height:1.55;color:#E8E8E8}
+.btn{display:block;background:#E9C46A;color:#0B2B1F;text-align:center;text-decoration:none;padding:16px;border-radius:8px;font-size:17px;font-weight:bold;margin:22px 0 12px}
+.hero .small{font-size:14px;color:#ccc;text-align:left;padding-bottom:20px}
+.mockup{background:#0B2B1F;padding:0 22px 30px;text-align:center}
+.mockup-box{background:#0B2B1F;border:2px solid #E9C46A;border-radius:12px;padding:22px 16px;position:relative}
+.mockup-box h2{color:#fff;font-size:30px;line-height:1}
+.mockup-box h2 span{color:#E9C46A;font-size:32px}
+.mockup-box p{color:#E9C46A;font-size:12px;margin-top:10px}
+.pig{font-size:55px;margin:12px 0}
+section{padding:32px 22px}
+h2.sec{font-size:30px;line-height:1.2;margin-bottom:14px}
+p.text{font-size:17px;line-height:1.6;color:#333}
+.card{background:#fff;border-radius:12px;padding:20px;margin:14px 0}
+.card b{font-size:18px}
+.card p{font-size:16px;line-height:1.5;color:#444;margin-top:6px}
+.dark{background:#0B2B1F;color:#fff;padding:32px 22px}
+.dark .label{color:#E9C46A;font-size:13px;letter-spacing:2px;font-weight:bold}
+.dark h2{font-size:32px;margin:12px 0}
+.dark p{font-size:17px;line-height:1.6;color:#E8E8E8}
+.check{background:#F5F0E6;color:#1a1a1a;border-radius:12px;padding:20px;margin-top:20px}
+.check li{list-style:none;font-size:16px;line-height:1.5;margin:12px 0}
+.check li:before{content:"✓ "}
+.price-box{background:#fff;border-radius:16px;padding:28px 22px;text-align:center;margin:0 22px 20px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.price-box .label{color:#B8962E;font-size:13px;letter-spacing:2px;font-weight:bold}
+.price-box .price{font-size:52px;font-weight:bold;margin:10px 0}
+.price-box p{font-size:15px;color:#555;line-height:1.5}
+.faq-item{background:#fff;border-radius:10px;padding:16px;margin:12px 0;font-size:16px;text-align:left}
+.footer{background:#0B2B1F;color:#fff;padding:36px 22px 22px;text-align:center}
+.footer .label{color:#E9C46A;font-size:13px;letter-spacing:2px}
+.footer h2{font-size:26px;line-height:1.3;margin:14px 0}
+.footer p{color:#ddd;font-size:16px;line-height:1.5}
+.footer .btn{margin-top:20px}
+.copy{font-size:12px;color:#aaa;margin-top:25px}
 </style>
 </head>
 <body>
 
-<!-- TOPO -->
 <div class="hero">
-<p style="letter-spacing:2px;font-size:13px">✦ ORGANIZAÇÃO FINANCEIRA COMEÇA COM UM PASSO</p>
-<h1>MÊS<br>SEM SUSTO</h1>
-<p><b>Seu mês pode ser mais leve. Seu dinheiro, mais organizado.</b><br><br>Conheça o Mês Sem Susto, um e-book digital para ajudar você a olhar com mais clareza para seus gastos e planejar melhor o seu dinheiro.</p>
+<div class="top">MÊS SEM SUSTO</div>
+<p style="margin-top:22px;color:#E9C46A;font-size:13px;letter-spacing:2px">ORGANIZAÇÃO FINANCEIRA COMEÇA COM UM PASSO</p>
+<h1>Seu mês pode ser<br>mais leve. Seu<br><span>dinheiro, mais<br>organizado.</span></h1>
+<p>Conheça o Mês Sem Susto, um e-book digital para ajudar você a olhar com mais clareza para seus gastos e planejar melhor o seu dinheiro.</p>
 <a class="btn" href="COLE-AQUI-SEU-LINK-DA-CAKTO">ADQUIRIR PRODUTO</a>
-<p style="font-size:14px">Produto digital • E-book • R$ 27,90</p>
+<p class="small">Produto digital • E-book • R$ 27,90</p>
 </div>
 
-<!-- DOR -->
-<section>
-<h2>Você sabe para onde vai seu dinheiro todo mês?</h2>
-<p style="color:#475569">Quando as despesas ficam espalhadas e não existe um plano, pode ser difícil entender o que está pesando no orçamento.</p>
-<div class="card"><h3>🧾 Contas acumuladas</h3><p>Fica difícil acompanhar vencimentos e compromissos.</p></div>
-<div class="card"><h3>💸 Gastos do dia a dia</h3><p>Pequenas compras podem passar despercebidas.</p></div>
-<div class="card"><h3>📅 Falta de planejamento</h3><p>Sem uma visão do mês, decidir como usar o dinheiro fica mais complicado.</p></div>
-</section>
-
-<!-- MATERIAL -->
-<div class="dark">
-<div class="container" style="padding:35px 20px"><!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mês Sem Susto - R$ 27,90</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f8fafc;color:#0f172a;text-align:center}
-.container{max-width:680px;margin:auto;padding:0 20px}
-.hero{background:#0f172a;color:white;padding:45px 20px 35px}
-.hero h1{font-size:46px;color:#22c55e;line-height:1.05;margin:15px 0}
-.hero h2{font-size:20px;color:#e2e8f0;font-weight:normal;line-height:1.4}
-.hero p{color:#cbd5e1;font-size:17px;line-height:1.5}
-.btn{display:block;background:#22c55e;color:white;text-decoration:none;padding:18px;border-radius:12px;font-size:20px;font-weight:bold;margin:22px 0}
-.btn2{display:block;background:#0f172a;color:white;text-decoration:none;padding:18px;border-radius:12px;font-size:20px;font-weight:bold;margin:22px 0}
-section{padding:35px 20px}
-.card{background:white;border-radius:16px;padding:24px;text-align:left;margin:15px 0;box-shadow:0 2px 10px rgba(0,0,0,0.06)}
-.card h3{font-size:20px;margin:0 0 8px}
-.card p{font-size:16px;color:#475569;line-height:1.5;margin:0}
-.dark{background:#0f172a;color:white}
-.dark p{color:#cbd5e1}
-.box-white{background:white;color:#0f172a;border-radius:16px;padding:25px;text-align:left}
-.box-white li{list-style:none;margin:12px 0;font-size:17px}
-.price{font-size:36px;font-weight:bold;margin:10px 0}
-.faq{background:white;border-radius:12px;padding:18px;text-align:left;margin:12px 0}
-.faq b{display:block;margin-bottom:6px}
-.faq p{color:#475569;margin:0;font-size:16px;line-height:1.5}
-.small{font-size:13px;color:#64748b;line-height:1.5}
-footer{background:#0f172a;color:white;padding:30px 20px}
-</style>
-</head>
-<body>
-
-<!-- TOPO -->
-<div class="hero">
-<p style="letter-spacing:2px;font-size:13px">✦ ORGANIZAÇÃO FINANCEIRA COMEÇA COM UM PASSO</p>
-<h1>MÊS<br>SEM SUSTO</h1>
-<p><b>Seu mês pode ser mais leve. Seu dinheiro, mais organizado.</b><br><br>Conheça o Mês Sem Susto, um e-book digital para ajudar você a olhar com mais clareza para seus gastos e planejar melhor o seu dinheiro.</p>
-<a class="btn" href="COLE-AQUI-SEU-LINK-DA-CAKTO">ADQUIRIR PRODUTO</a>
-<p style="font-size:14px">Produto digital • E-book • R$ 27,90</p>
+<div class="mockup">
+<div class="mockup-box">
+<p style="color:#fff;font-size:12px;text-align:left">📊 Planeje seu mês<br>💰 Controle seus gastos<br>📈 Crie hábitos financeiros</p>
+<h2>MÊS<br><span>SEM<br>SUSTO</span></h2>
+<p>SUPERE O FIM DO MÊS<br>SEM APERTOS FINANCEIROS</p>
+<div class="pig">🐷</div>
+<p style="color:#fff">Assuma o controle<br>da sua vida financeira!</p>
+<p style="color:#fff;font-size:13px">Mês mais<br>organizado!</p>
+</div>
 </div>
 
-<!-- DOR -->
 <section>
-<h2>Você sabe para onde vai seu dinheiro todo mês?</h2>
-<p style="color:#475569">Quando as despesas ficam espalhadas e não existe um plano, pode ser difícil entender o que está pesando no orçamento.</p>
-<div class="card"><h3>🧾 Contas acumuladas</h3><p>Fica difícil acompanhar vencimentos e compromissos.</p></div>
-<div class="card"><h3>💸 Gastos do dia a dia</h3><p>Pequenas compras podem passar despercebidas.</p></div>
-<div class="card"><h3>📅 Falta de planejamento</h3><p>Sem uma visão do mês, decidir como usar o dinheiro fica mais complicado.</p></div>
+<h2 class="sec">Você sabe para onde vai seu dinheiro todo mês?</h2>
+<p class="text">Quando as despesas ficam espalhadas e não existe um plano, pode ser difícil entender o que está pesando no orçamento.</p>
+<div class="card"><b>🧾 Contas acumuladas</b><p>Fica difícil acompanhar vencimentos e compromissos.</p></div>
+<div class="card"><b>💸 Gastos do dia a dia</b><p>Pequenas compras podem passar despercebidas.</p></div>
+<div class="card"><b>📅 Falta de planejamento</b><p>Sem uma visão do mês, decidir como usar o dinheiro fica mais complicado.</p></div>
 </section>
 
-<!-- MATERIAL -->
 <div class="dark">
-<div class="container" style="padding:35px 20px">
+<div class="label">CONHEÇA O MATERIAL</div>
+<h2>MÊS SEM SUSTO</h2>
+<p>Um e-book digital pensado para apoiar você na organização financeira do mês. Uma oportunidade de começar a observar seus hábitos, colocar as despesas em perspectiva e planejar com mais intenção.</p>
+<div class="check">
+<li>✓ Mais atenção às despesas mensais</li>
+<li>✓ Mais clareza para acompanhar seus gastos</li>
+<li>✓ Planejamento financeiro com objetivos realistas</li>
+<li>✓ Um começo prático para criar hábitos de organização</li>
+</div>
+</div>
+
+<section>
+<h2 class="sec">Organize um passo de cada vez</h2>
+<p class="text">Não é preciso resolver tudo de uma vez. Comece conhecendo melhor sua realidade financeira e escolha um próximo passo possível.</p>
+<div class="card" style="margin-top:20px"><h2 class="sec" style="font-size:28px">Comece a cuidar melhor do seu planejamento</h2><p class="text">Adquira o e-book Mês Sem Susto e dê o primeiro passo para acompanhar seu dinheiro com mais consciência.</p></div>
+</section>
+
+<div style="padding:0 0 30px">
+<div class="price-box">
+<div class="label">ACESSO AO PRODUTO DIGITAL</div>
+<div class="price">R$ 27,90</div>
+<p>Pagamento único pelo checkout da Cakto.</p>
+<a class="btn" href="COLE-AQUI-SEU-LINK-DA-CAKTO" style="background:#E9C46A">ADQUIRIR PRODUTO</a>
+<p style="font-size:13px">Você será direcionado(a) ao checkout para concluir a compra.</p>
+<p style="font-size:13px;margin-top:12px">O e-book é um material educativo de organização financeira. Os resultados dependem da realidade e das decisões de cada pessoa; não há promessa de economia ou resultado financeiro específico.</p>
+</div>
+</div>
+
+<section style="padding-top:0">
+<h2 class="sec">Perguntas frequentes</h2>
+<div class="faq-item">▶ <b>O produto é físico?</b><br><span style="color:#555">Não. Mês Sem Susto é um produto digital em formato de e-book.</span></div>
+<div class="faq-item">▶ <b>Quanto custa?</b><br><span style="color:#555">O valor anunciado é R$ 27,90, em pagamento único.</span></div>
+<div class="faq-item">▶ <b>Como faço para comprar?</b><br><span style="color:#555">Clique em “ADQUIRIR PRODUTO” e finalize o pedido no checkout da Cakto.</span></div>
+<div class="faq-item">▶ <b>Preciso entender de finanças?</b><br><span style="color:#555">Não é necessário ter conhecimento avançado. O material foi apresentado como um ponto de partida para organização financeira.</span></div>
+</section>
+
+<div class="footer">
+<div class="label">SEU PRÓXIMO MÊS COMEÇA COM UMA ESCOLHA</div>
+<h2>Mais clareza para planejar. Mais consciência para decidir.</h2>
+<p>Dê o primeiro passo para organizar seus gastos com o Mês Sem Susto.</p>
+<a class="btn" href="COLE-AQUI-SEU-LINK-DA-CAKTO">ADQUIRIR PRODUTO — R$ 27,90</a>
+<div class="copy">MÊS SEM SUSTO • Produto digital</div>
+</div>
+
+</body>
+</html>
